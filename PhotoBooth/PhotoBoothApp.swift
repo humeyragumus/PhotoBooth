@@ -11,7 +11,7 @@ import SwiftUI
 struct PhotoBoothApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            LaunchScreen()   // senin ana ekranın
         }
     }
 }
